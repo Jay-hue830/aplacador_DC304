@@ -1,24 +1,20 @@
-
-export default function Home() {
+export default function AboutPage() {
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-col items-center justify-center text-center p-10">
-        <h1 className="text-4xl font-bold text-blue-600 dark:text-blue-400">
-          Welcome to My Website!
-        </h1>
+    <main className="flex min-h-screen flex-col items-center p-10 text-center">
+      <h1 className="text-4xl font-bold text-blue-600 dark:text-blue-400">
+        About
+      </h1>
 
-        <h2 className="mt-4 text-3xl font-semibold text-gray-900 dark:text-white">
-          Jaycel Aplacador
-        </h2>
-
-        <p className="mt-4 text-lg text-gray-600 dark:text-gray-400">
-          Welcome to my Next.js Application.
+      <div className="mt-6 max-w-2xl text-lg text-gray-600 dark:text-gray-400">
+        <p>
+          My name is Jaycel Aplacador, and I am learning to build modern web
+          applications with Next.js and React.
         </p>
-
-        <p className="mt-2 text-sm text-gray-500">
-          Created by Jaycel Aplacador
+        <p className="mt-3">
+          I enjoy creating useful, accessible projects and improving my skills
+          through hands-on development.
         </p>
-      </main>
-    </div>
+      </div>
+    </main>
   );
 }
