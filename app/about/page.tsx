@@ -1,22 +1,16 @@
-
 export default function AboutPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center justify-center bg-gray-100 p-8">
-      <div className="bg-white p-10 rounded-xl shadow-lg max-w-xl text-center">
-        <h1 className="text-4xl font-bold text-blue-600 mb-6">
-          About
-        </h1>
+    <main className="mx-auto max-w-3xl px-6 py-16">
+      <h1 className="mb-6 text-4xl font-bold">About Me</h1>
 
-        <p className="text-lg text-gray-700 mb-4">
-          My name is Jaycel Aplacador, and I am a third-year
-          Bachelor of Science in Information Technology student.
-        </p>
+      <p className="mb-4 text-lg text-gray-600">
+        Hi! I am a college student passionate about technology and web development.
+      </p>
 
-        <p className="text-lg text-gray-700">
-          I enjoy learning web development, programming, and
-          creating useful applications that solve real-world problems.
-        </p>
-      </div>
+      <p className="text-lg text-gray-600">
+        I enjoy learning new programming skills, building projects, and exploring
+        how technology can solve real-world problems.
+      </p>
     </main>
   );
 }

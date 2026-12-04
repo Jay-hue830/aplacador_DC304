@@ -1,30 +1,43 @@
 import Link from "next/link";
 import { projects } from "@/lib/projects";
 
-export const metadata = { title: "Projects | Jaycel Aplacador" };
+export const metadata = {
+  title: "Projects | Jaycel Aplacador",
+};
 
 export default function ProjectsPage() {
-	return (
-		<main className="flex min-h-screen flex-col items-center p-10">
-			<h1 className="text-4xl font-bold text-blue-600 dark:text-blue-400">
-				Projects
-			</h1>
+  return (
+    <main className="mx-auto min-h-screen w-full max-w-6xl px-6 py-16">
+      <div className="mb-12">
+        <p className="mb-3 font-semibold uppercase tracking-widest text-blue-400">
+          My Portfolio
+        </p>
 
-			<section className="mt-8 grid w-full max-w-4xl gap-6 md:grid-cols-3">
-				{projects.map((project) => (
-					<article
-						key={project.slug}
-						className="rounded-lg border border-gray-200 p-6 shadow-sm dark:border-gray-700"
-					>
-						<h2 className="text-2xl font-semibold">
-							<Link href={`/projects/${project.slug}`}>{project.name}</Link>
-						</h2>
-						<p className="mt-3 text-gray-600 dark:text-gray-400">
-							{project.description}
-						</p>
-					</article>
-				))}
-			</section>
-		</main>
-	);
+        <h1 className="mb-4 text-4xl font-bold md:text-5xl">My Projects</h1>
+
+        <p className="max-w-2xl text-lg leading-relaxed text-gray-400">
+          Here are some projects that showcase my creativity, knowledge, and
+          programming skills.
+        </p>
+      </div>
+
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {projects.map((project) => (
+          <Link
+            key={project.slug}
+            href={`/projects/${project.slug}`}
+            className="rounded-2xl border border-gray-700 bg-gray-900 p-7 shadow-lg transition duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-blue-500/10"
+          >
+            <h2 className="mb-4 text-2xl font-bold text-white">
+              {project.name}
+            </h2>
+
+            <p className="leading-relaxed text-gray-400">
+              {project.description}
+            </p>
+          </Link>
+        ))}
+      </div>
+    </main>
+  );
 }
