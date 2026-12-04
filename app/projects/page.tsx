@@ -1,14 +1,8 @@
 import Link from "next/link";
-<<<<<<< HEAD
 import type { Metadata } from "next";
 import { projects } from "@/lib/projects";
 
 export const metadata: Metadata = {
-=======
-import { projects } from "@/lib/projects";
-
-export const metadata = {
->>>>>>> origin/main
   title: "Projects | Jaycel Aplacador",
 };
 
