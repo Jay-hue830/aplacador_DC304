@@ -4,7 +4,7 @@ export default function AboutPage() {
       <h1 className="mb-6 text-4xl font-bold">About Me</h1>
 
       <p className="mb-4 text-lg text-gray-600">
-        Hi! Im a college student passionate about technology and web development.
+        Hi! I am a college student passionate about technology and web development.
       </p>
 
       <p className="text-lg text-gray-600">

@@ -1,8 +1,14 @@
 import Link from "next/link";
+<<<<<<< HEAD
 import type { Metadata } from "next";
 import { projects } from "@/lib/projects";
 
 export const metadata: Metadata = {
+=======
+import { projects } from "@/lib/projects";
+
+export const metadata = {
+>>>>>>> origin/main
   title: "Projects | Jaycel Aplacador",
 };
 
@@ -14,13 +20,11 @@ export default function ProjectsPage() {
           My Portfolio
         </p>
 
-        <h1 className="mb-4 text-4xl font-bold md:text-5xl">
-          My Projects
-        </h1>
+        <h1 className="mb-4 text-4xl font-bold md:text-5xl">My Projects</h1>
 
         <p className="max-w-2xl text-lg leading-relaxed text-gray-400">
-          Here are some of my projects and activities that showcase
-          my creativity, knowledge, and programming skills.
+          Here are some projects that showcase my creativity, knowledge, and
+          programming skills.
         </p>
       </div>
 
