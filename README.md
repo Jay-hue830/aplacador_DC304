@@ -34,3 +34,17 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Lab 1: Project Pages
+
+### Why do we `await params` in Next.js 16?
+
+Route parameters are provided as a promise in Next.js 16, so we await them before using values such as a project slug.
+
+### When does `loading.tsx` show, and when does `error.tsx` show?
+
+`loading.tsx` appears while the route is waiting for its page content. `error.tsx` appears when rendering that route throws an error.
+
+### Why must `error.tsx` start with `"use client"`?
+
+The error screen needs to run in the browser so its Try again button can call the interactive `retry` function.

@@ -1,27 +1,10 @@
-export const metadata = {
+import Link from "next/link";
+import type { Metadata } from "next";
+import { projects } from "@/lib/projects";
+
+export const metadata: Metadata = {
   title: "Projects | Jaycel Aplacador",
 };
-
-const projects = [
-  {
-    id: 1,
-    name: "Project One",
-    description: "A simple website created using Next.js.",
-    category: "Web Development",
-  },
-  {
-    id: 2,
-    name: "Project Two",
-    description: "A student project for practicing programming skills.",
-    category: "Programming",
-  },
-  {
-    id: 3,
-    name: "Project Three",
-    description: "A personal project showcasing my creativity and skills.",
-    category: "Personal Project",
-  },
-];
 
 export default function ProjectsPage() {
   return (
@@ -43,14 +26,11 @@ export default function ProjectsPage() {
 
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((project) => (
-          <div
-            key={project.id}
+          <Link
+            key={project.slug}
+            href={`/projects/${project.slug}`}
             className="rounded-2xl border border-gray-700 bg-gray-900 p-7 shadow-lg transition duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-blue-500/10"
           >
-            <span className="mb-5 inline-block rounded-full bg-blue-500/10 px-4 py-2 text-sm font-medium text-blue-400">
-              {project.category}
-            </span>
-
             <h2 className="mb-4 text-2xl font-bold text-white">
               {project.name}
             </h2>
@@ -58,7 +38,7 @@ export default function ProjectsPage() {
             <p className="leading-relaxed text-gray-400">
               {project.description}
             </p>
-          </div>
+          </Link>
         ))}
       </div>
     </main>
