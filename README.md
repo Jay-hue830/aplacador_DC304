@@ -47,3 +47,25 @@ The error screen needs to run in the browser so its Try again button can call th
 3. **Why must `error.tsx` start with `"use client"`?**  
    An `error.tsx` file is a React error boundary, and React error boundaries run as Client Components so they can handle runtime errors and use the `retry` function.
 >>>>>>> origin/main
+
+## Lab 2: Favorite Button
+
+**GitHub:** https://github.com/Jay-hue830/aplacador_DC304
+
+### Answers
+
+1. **Which file has `"use client"`, and why does it need it?**
+
+   `app/projects/[slug]/favorite-button.tsx` has `"use client"`. It needs the directive because it uses React state and a click handler to toggle the button label in the browser.
+
+2. **Why does your project page not have `"use client"`?**
+
+   The project page only loads and displays project information, which can run on the server. It can render the interactive favorite button as a Client Component without making the whole page one.
+
+3. **What did the error say when you removed `"use client"`?**
+
+   The build reported: “You're importing a module that depends on `useState` into a React Server Component module. This API is only available in Client Components.” It also said to mark the file or its parent with the `"use client"` directive.
+
+4. **If you refresh the page, does the button go back to "Add to favorites"? Why?**
+
+   Yes. The favorite is only kept in component state, which starts as `false` again after a refresh; it is not saved to a database or browser storage.
