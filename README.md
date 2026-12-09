@@ -46,6 +46,7 @@ The error screen needs to run in the browser so its Try again button can call th
 =======
 3. **Why must `error.tsx` start with `"use client"`?**  
    An `error.tsx` file is a React error boundary, and React error boundaries run as Client Components so they can handle runtime errors and use the `retry` function.
+<<<<<<< HEAD
 >>>>>>> origin/main
 
 ## Lab 2: Favorite Button
@@ -69,3 +70,16 @@ The error screen needs to run in the browser so its Try again button can call th
 4. **If you refresh the page, does the button go back to "Add to favorites"? Why?**
 
    Yes. The favorite is only kept in component state, which starts as `false` again after a refresh; it is not saved to a database or browser storage.
+=======
+
+## Lab 3: Searchable Projects Page
+
+1. **Which of your files are Client Components, and why?**  
+   `app/components/ProjectSearch.tsx` and `app/components/FavoriteButton.tsx` are Client Components because they use React state and event handlers for typing in the search box and toggling a favorite. `app/projects/error.tsx` is also a Client Component because Next.js error boundaries need client-side state and the `retry` event handler.
+
+2. **Why is your `/projects` page not a Client Component?**  
+   The `/projects` page does not need browser APIs or client-side state. It reads the project data and renders the page on the server, keeping most of the page code and JavaScript off the client.
+
+3. **How does the list get from the server page to the search box?**  
+   The Server Component imports `projects` and passes the plain array to `ProjectSearch` as a `projects` prop. The search component receives that serializable data and filters it in state using the text entered by the user.
+>>>>>>> bdb4925 (SEARCHABLE PROJECTS PAGE)

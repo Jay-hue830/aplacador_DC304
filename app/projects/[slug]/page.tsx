@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import FavoriteButton from "@/app/components/FavoriteButton";
 import { projects } from "@/lib/projects";
 import FavoriteButton from "./favorite-button";
 
@@ -32,6 +33,7 @@ export default async function ProjectPage({
       <p className="mb-10 text-lg leading-relaxed text-gray-400">
         {project.description}
       </p>
+<<<<<<< HEAD
       <div className="mb-10 flex flex-wrap items-center gap-4">
         <FavoriteButton />
         <Link
@@ -41,6 +43,12 @@ export default async function ProjectPage({
           Back to all projects
         </Link>
       </div>
+=======
+      <FavoriteButton projectName={project.name} />
+      <Link className="mt-8 underline" href="/projects">
+        Back to Projects
+      </Link>
+>>>>>>> bdb4925 (SEARCHABLE PROJECTS PAGE)
     </main>
   );
 }
